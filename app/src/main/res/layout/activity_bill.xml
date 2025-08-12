@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgrounddddddd"
+    android:padding="16dp"
+    tools:context=".Bill">
+
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+                <TableRow>
+                        <TextView
+                            android:id="@+id/gName"
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:text="Name"
+                            android:textStyle="bold"
+                            android:textSize="18sp"
+                            android:gravity="center"/>
+
+                        <TextView
+                            android:id="@+id/gUnit"
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:text="Unit"
+                            android:textStyle="bold"
+                            android:textSize="18sp"
+                            android:gravity="center"/>
+
+                        <TextView
+                            android:id="@+id/gPrice"
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:text="Price"
+                            android:textStyle="bold"
+                            android:textSize="18sp"
+                            android:gravity="center"/>
+
+                        <TextView
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:text="Total"
+                            android:textStyle="bold"
+                            android:textSize="18sp"
+                            android:gravity="center"/>
+                </TableRow>
+        </TableLayout>
+
+
+        <ListView
+            android:id="@+id/lvbill"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+
+        <TextView
+            android:id="@+id/tvbill"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill Amount: 0"
+            android:textSize="25sp"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:paddingTop="16dp"/>
+
+
+        <Button
+            android:id="@+id/btpay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Continue"
+            android:textSize="25sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="8dp"/>
+
+</LinearLayout>

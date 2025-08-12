@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "418693147704",
+    "firebase_url": "https://harvesthub-ac97b-default-rtdb.firebaseio.com",
+    "project_id": "harvesthub-ac97b",
+    "storage_bucket": "harvesthub-ac97b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418693147704:android:c6e9f2cccd4335dce14acd",
+        "android_client_info": {
+          "package_name": "com.example.harvesthub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVKoI2jfAnUqBuWo1xu69OmEOm6J5e5J4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/backgrounddddddd"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Shopnow">
+
+    <ListView
+        android:id="@+id/lv"
+        android:layout_width="wrap_content"
+        android:layout_height="550sp"/>
+
+    <TextView
+        android:id="@+id/tvTotal"
+        android:layout_width="300sp"
+        android:layout_height="50sp"
+        android:layout_marginLeft="50sp"
+        android:hint="Total Price: 0"
+        android:textColorHint="@color/black"
+        android:textSize="25sp"
+        android:layout_marginTop="570sp"
+        />
+    <Button
+        android:id="@+id/btOrder"
+        android:layout_width="300sp"
+        android:layout_height="50sp"
+        android:layout_marginTop="640sp"
+        android:layout_marginLeft="50sp"
+        android:hint="Place Order"
+        android:textSize="25sp"
+        android:textColor="@color/black"/>
+
+</RelativeLayout>

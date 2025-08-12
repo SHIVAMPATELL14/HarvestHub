@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Delete">
+
+
+        <Spinner
+            android:id="@+id/spGrocerydel"
+            android:layout_width="300sp"
+            android:layout_height="50sp"
+            android:layout_marginTop="50sp"
+            android:layout_marginLeft="50sp"
+            />
+        <EditText
+            android:id="@+id/etStockdel"
+            android:layout_width="300sp"
+            android:layout_height="50sp"
+            android:layout_marginTop="150sp"
+            android:layout_marginLeft="50sp"
+            android:textSize="25sp"
+            android:hint="Stock"
+            android:textColorHint="@color/black"
+            />
+
+        <EditText
+            android:id="@+id/etPricedel"
+            android:layout_width="300sp"
+            android:layout_height="50sp"
+            android:layout_marginTop="230sp"
+            android:layout_marginLeft="50sp"
+            android:hint="Price"
+            android:textSize="25sp"
+            android:textColorHint="@color/black"
+            />
+
+        <Button
+            android:id="@+id/btdel"
+            android:layout_width="150sp"
+            android:layout_height="50sp"
+            android:layout_marginTop="400sp"
+            android:layout_marginLeft="20sp"
+            android:hint="Delete"
+            android:textSize="25sp"
+            android:textColor="@color/black"
+            />
+        <Button
+            android:id="@+id/btcan"
+            android:layout_width="150sp"
+            android:layout_height="50sp"
+            android:layout_marginTop="400sp"
+            android:layout_marginLeft="250sp"
+            android:hint="Cancel"
+            android:textSize="25sp"
+            android:textColor="@color/black"
+            />
+    </RelativeLayout>
+

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+
+    <EditText
+        android:id="@+id/etAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Address:"
+        android:paddingVertical="12dp"
+        android:minHeight="48dp" />
+
+
+    <EditText
+        android:id="@+id/etCity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etAddress"
+        android:layout_marginTop="16dp"
+        android:hint="City:"
+        android:paddingVertical="12dp"
+        android:minHeight="48dp" />
+
+
+    <EditText
+        android:id="@+id/etState"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etCity"
+        android:layout_marginTop="16dp"
+        android:hint="State:"
+        android:paddingVertical="12dp"
+        android:minHeight="48dp" />
+
+
+    <EditText
+        android:id="@+id/etCon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etState"
+        android:layout_marginTop="16dp"
+        android:hint="Country:"
+        android:paddingVertical="12dp"
+        android:minHeight="48dp" />
+
+
+    <Button
+        android:id="@+id/btconn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etCon"
+        android:layout_marginTop="32dp"
+        android:text="Continue"
+        android:textSize="18sp" />
+
+
+</RelativeLayout>
